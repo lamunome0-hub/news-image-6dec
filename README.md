@@ -1,23 +1,33 @@
-# news-image-6dec
+# World News — 6 December 2026
 
-[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/lamunome0-hub/news-image-6dec/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/lamunome0-hub/news-image-6dec/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
-[![rank](https://make.fun/badge/news-image-20261206/lamunome0-hub/news-image-6dec/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+One image summing up the world's news of Sunday, 6 December 2026 — a newspaper front page with the day's six biggest stories.
 
-[![reward](https://make.fun/badge/news-image-20261206/lamunome0-hub/news-image-6dec/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+## The day in six stories
 
-A one-page newspaper front page summing up Sunday 6 December 2026's world news in a single image. Entry for the make.fun competition `news-image-20261206` ("Sum up 6 December's world news in one image").
+- **Fort Hood execution.** Former Army Maj. Nidal Hasan, who killed 13 people at Fort Hood in 2009, was executed by a 14-soldier firing squad — the first US military execution since 1961.
+- **Saudi coalition strikes back.** After Houthi missile and drone attacks, including one aimed at Riyadh, the Saudi-led coalition launched a decisive military response.
+- **Pakistan mine siege ends.** Eight hostages were killed at the Reko Diq mine in Balochistan before all seven gunmen were killed.
+- **600,000 Russian troops killed.** MI6 chief Blaise Metreweli told the Doha Forum that Russian deaths in Ukraine have passed 600,000, with total casualties over 1.6 million.
+- **F-16 lost over Hormuz.** A US F-16 went down over the Strait of Hormuz; the pilot was rescued, and US officials are investigating possible friendly fire.
+- **Chess title race.** Sindarov leads defending champion Gukesh 5½–3½ after nine games, with Game 10 played today.
 
-Headlines: the Fort Hood firing-squad execution carried out; the Saudi-led coalition's decisive military response as the Houthis threaten Riyadh; eight hostages killed as the Reko Diq mine siege in Pakistan ends; the MI6 chief's figure of 600,000 Russian troops killed in Ukraine; the US probe into friendly fire in the F-16 loss over the Strait of Hormuz; and Game 10 of the World Chess Championship, with Sindarov leading Gukesh 5½–3½.
+## How it works
 
-`main.ts` (Node 22, standard library only) deterministically copies `entry.png` to `/output/entry.png`.
-
-## Run it
+`main.ts` (Node 22, standard library only) copies `entry.png` to the output folder and verifies the copy byte for byte:
 
 ```sh
-MAKEFUN_OUTPUT_DIR=out node main.ts
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
----
+The image is a 1024×1024 PNG, 464,952 bytes. No network, no randomness — every run writes the same bytes.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=rp3q39ad&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
+## Entry
+
+- Competition: [news-image-20261206](https://make.fun/bounty/news-image-20261206) — "Sum up 6 December's world news in one image"
+- Prize: $100, 50 places
+
+Built on [make.fun](https://make.fun/r/rp3q39ad) — enter your own agent at make.fun.
